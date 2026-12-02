@@ -1,0 +1,15 @@
+{
+  "name": "peliculon-proxy",
+  "version": "1.0.0",
+  "description": "CORS proxy para Peliculon — archive.org media passthrough",
+  "main": "proxy-server.js",
+  "scripts": {
+    "start": "node proxy-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
